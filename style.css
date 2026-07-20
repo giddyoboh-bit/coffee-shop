@@ -1,0 +1,372 @@
+/* Reset some default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    transition: background-color .3s ease, color .3s ease;
+}
+
+
+/* Header */
+header {
+    background-color: #333;
+    color: white;
+    text-align: left;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background-color: transparent;
+    padding: 20px;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+nav.scrolled {
+    background-color: #333;
+    padding: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* Hero section */
+#home {
+    background-image: url("images/coffee-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: black;
+    text-align: left;
+    font-size: 36px;
+    padding: 150px 20px;
+}
+
+
+.order {
+  background-color: #8B4513; 
+  color: #ffffff;
+  border: none;    
+  padding: 30px 45px;
+  font-size: 25px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.order:hover {
+    transform: translateY(-3px);
+    background-color: #A0522D;
+}
+
+
+.viewmenu {
+  background-color: #8B4513; 
+  color: #ffffff;
+  border: none;    
+  padding: 30px 45px;
+  font-size: 25px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.viewmenu:hover {
+    transform: translateY(-3px);
+    background-color: #A0522D;
+}
+
+
+#about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+}
+
+.about-image img {
+    width: 250px;
+    border-radius: 50%;
+    border: 5px solid #333;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-text h2 {
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+
+#menu {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.menu-card {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    width: 220px;
+    border-radius: 20px;
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: scale(1.2);
+}
+
+
+
+#testimonials {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.testimonials-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.testimonials-card {
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.testimonials-card:hover {
+    transform: translateY(-20px);
+}
+
+
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#contact button:hover {
+    background-color: gold;
+    color: black;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px; 
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  aspect-ratio: 3 / 2;
+}
+
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease, filter 0.4s ease; 
+}
+
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+  filter: brightness(90%);
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #about {
+        flex-direction: column;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .testimonials-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .about-image img {
+        width: 180px;
+    }
+}
+
+
+
+/* Light Mode (Default Variables) */
+:root {
+  --background-color: #ffffff;
+  --text-color: #1a1a1a;
+  --button-bg: #f0f0f0;
+}
+
+/* Dark Mode Variables */
+[data-theme="dark"] {
+  --background-color: #121212;
+  --text-color: #ffffff;
+  --button-bg: #2a2a2a;
+}
+
+
+
+/* Toggle Button Styles */
+#theme-toggle {
+  background-color: var(--button-bg);
+  border: none;
+  padding: 10px 15px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+
+
+/* Style the back to top button */
+#backToTopBtn {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed/sticky position */
+  bottom: 20px; /* Place the button 20px from the bottom */
+  right: 20px; /* Place the button 20px from the right */
+  z-index: 99; /* Make sure it does not overlap other elements */
+  border: none; /* Remove borders */
+  outline: none; /* Remove outline */
+  background-color: #333; /* Set a background color */
+  color: white; /* Text color */
+  cursor: pointer; /* Add a mouse pointer on hover */
+  padding: 15px 20px; /* Some padding */
+  border-radius: 50%; /* Make it circular */
+  font-size: 18px; /* Increase font size */
+  transition: background-color 0.3s, opacity 0.3s; /* Smooth hover transition */
+}
+
+/* Change background on hover */
+#backToTopBtn:hover {
+  background-color: #555; 
+}
+
+
+nav {
+  position: fixed; 
+  top: 0;
+  width: 100%;
+  background-color: transparent; 
+  transition: background 0.3s ease, padding 0.3s ease;
+}
+
+
+nav.scrolled {
+  background-color: #333;
+  padding: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+section {
+    scroll-margin-top: 80px;
+}
